@@ -292,26 +292,6 @@ h3 {
         border-width: 1.2vw;
     }
 
-    #LinkedIn {
-        top: 10%;
-    }
-
-    #Itch {
-        top: 10%;
-    }
-
-    #Email {
-        top: 10%;
-    }
-
-    #Github {
-        top: 10%;
-    }
-
-    #HomeButton {
-        top: 10%;
-    }
-
     .EngineIcon {
         bottom: 2vw;
     }
@@ -327,6 +307,17 @@ h3 {
 
     body {
         font-size: 3vw;
+    }
+
+    .BigButton {
+        width: 20vw;
+        height: 10vw;
+        font-size: 3vw;
+    }
+
+    #About {
+        width: 90%;
+        margin: auto;
     }
 }
 
