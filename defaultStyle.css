@@ -328,7 +328,7 @@ h3 {
     align-items: flex-start;
     display: flex;
     flex-wrap: wrap;
-    width: 1500px;
+    max-width: 1500px;
     justify-content: center;
     gap: 10px;
 }
