@@ -314,8 +314,28 @@ h3 {
         left: 4vw;
     }
 
+    #LinkedIn {
+        font-size: 10vw;
+    }
+
+    #HomeButton {
+        font-size: 10vw;
+    }
+
+    #Github {
+        font-size: 10vw;
+    }
+
+    #Itch {
+        font-size: 10vw;
+    }
+
+    #Email {
+        font-size: 10vw;
+    }
+
     #Taskbar {
-        height: 5%;
+        height: 7%;
         border-bottom-width: 2vw;
     }
 
