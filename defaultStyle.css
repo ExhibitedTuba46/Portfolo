@@ -56,10 +56,10 @@ h3 {
     padding-right: 3vw;
     border-radius: 1vw;
     width: 50vw;
-    height: 4vw;
+    height: auto;
     justify-content: center;
     align-items: center;
-    padding-bottom: 10vw;
+    padding-bottom: 1vw;
 }
 
 #Taskbar {
